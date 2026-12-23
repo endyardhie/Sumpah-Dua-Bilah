@@ -48,16 +48,13 @@ Semua tokoh memakai topeng polos atau penutup kepala. Perasaan mereka terlihat d
 
 ## 🎬 Alur permainan
 
-```mermaid
-flowchart TD
-    A["🏮 Layar judul"] --> B["🎞️ Sinematik pembuka<br/>(segera hadir)"]
-    B --> C["⚔️ Duel di halaman kuil"]
-    C -->|HP Kaito habis| D["🌧️ Kau tumbang"]
-    D -->|Coba lagi| C
-    C -->|HP Oboro habis| E["🙇 Oboro berlutut"]
-    E --> F["🌅 Sinematik penutup<br/>(segera hadir)"]
-    F --> A
-```
+<div align="center">
+
+🏮 **Judul** &nbsp;➜&nbsp; 🎞️ Sinematik pembuka 🚧 &nbsp;➜&nbsp; ⚔️ **Duel** &nbsp;➜&nbsp; 🙇 **Oboro berlutut** &nbsp;➜&nbsp; 🌅 Sinematik penutup 🚧
+
+🌧️ Kalah? Tekan **Coba lagi** dan duel dimulai ulang dalam kurang dari 2 detik.
+
+</div>
 
 | Babak | Yang terjadi | Status |
 |---|---|:-:|
