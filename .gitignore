@@ -1,0 +1,7 @@
+.godot/
+build/
+*.keystore
+*.jks
+.env
+assets/incoming/
+android/

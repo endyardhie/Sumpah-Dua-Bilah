@@ -1,0 +1,78 @@
+{
+  "pemain": {
+    "hp": 100,
+    "stamina": 100,
+    "stamina_pulih_per_detik": 22,
+    "stamina_jeda_pulih": 0.6,
+    "kecepatan_jalan": 3.0,
+    "radius_tubuh": 0.34,
+    "tinggi_tubuh": 1.7,
+    "ringan": {
+      "kerusakan": 10, "keseimbangan": 4, "stamina": 10,
+      "persiapan": 0.12, "aktif": 0.14, "pemulihan": 0.22,
+      "jeda_kena_ms": 50, "maju": 0.8
+    },
+    "berat": {
+      "kerusakan": 25, "keseimbangan": 12, "stamina": 25,
+      "persiapan": 0.45, "aktif": 0.16, "pemulihan": 0.36,
+      "jeda_kena_ms": 90, "maju": 1.3
+    },
+    "tangkis": {
+      "stamina": 15, "kerusakan_tembus": 0.2,
+      "keseimbangan_sempurna": 20, "jeda_kena_ms": 110
+    },
+    "hindar": { "stamina": 20, "kebal": 0.25, "durasi": 0.34, "jarak": 2.5 },
+    "terkena": { "durasi": 0.32 },
+    "jangkauan_bilah": 1.15,
+    "hp_rendah": 0.3
+  },
+  "kesulitan": {
+    "murid": { "jendela_tangkis": 0.26 },
+    "pendekar": { "jendela_tangkis": 0.18 },
+    "guru": { "jendela_tangkis": 0.13 }
+  },
+  "bos": {
+    "hp": 600,
+    "keseimbangan": 100,
+    "keseimbangan_pulih_per_detik": 5,
+    "keseimbangan_jeda_pulih": 2.0,
+    "goyah_durasi": 3.0,
+    "goyah_pengali": 1.5,
+    "celah_minimal": 0.8,
+    "jeda_reaksi": 0.25,
+    "peluang_menahan": 0.4,
+    "menahan_durasi": 0.55,
+    "kecepatan_jalan": 1.9,
+    "jarak_ideal": 2.3,
+    "radius_tubuh": 0.38,
+    "tinggi_tubuh": 1.75,
+    "jeda_antar_serangan": [0.5, 1.3],
+    "serangan": {
+      "tebas_silang": {
+        "bobot": 4, "jarak_maks": 3.0, "tangkis": "biasa", "kunci_arah": 0.12, "maju": 2.0,
+        "pukulan": [ { "persiapan": 0.60, "aktif": 0.18, "kerusakan": 14 } ],
+        "pemulihan": 0.95
+      },
+      "rangkaian_tiga": {
+        "bobot": 3, "jarak_maks": 3.0, "tangkis": "biasa", "kunci_arah": 0.10, "maju": 1.8,
+        "pukulan": [
+          { "persiapan": 0.50, "aktif": 0.15, "kerusakan": 9 },
+          { "persiapan": 0.35, "aktif": 0.15, "kerusakan": 9 },
+          { "persiapan": 0.35, "aktif": 0.15, "kerusakan": 9 }
+        ],
+        "pemulihan": 1.1
+      },
+      "tusukan": {
+        "bobot": 2.5, "jarak_maks": 4.2, "tangkis": "sempurna", "kunci_arah": 0.20, "maju": 2.6,
+        "pukulan": [ { "persiapan": 0.70, "aktif": 0.20, "kerusakan": 22 } ],
+        "pemulihan": 1.05
+      },
+      "serangan_maut": {
+        "bobot": 1.5, "jarak_maks": 4.0, "tangkis": "tidak", "kunci_arah": 0.15, "maju": 3.0,
+        "pukulan": [ { "persiapan": 1.00, "aktif": 0.20, "kerusakan": 38 } ],
+        "pemulihan": 1.35
+      }
+    }
+  },
+  "arena_radius": 8.4
+}
